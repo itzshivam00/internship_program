@@ -1,10 +1,8 @@
 # TODO
 
-- [x] Implement missing backend Express server (`Backend/server.js`) with `/health` and basic todo REST endpoints.
-
-- [x] Add `dev`/`start` scripts to `Backend/package.json`.
-
-- [x] Install & run backend (`Backend`) and ensure `/health` responds.
-
-- [ ] (Optional) Update React app to use backend instead of localStorage (only if requested).
+## GitHub deployment
+- [x] Confirm project builds with `npm run build`.
+- [x] Add `base: './'` to `vite.config.js` for GitHub Pages sub-path support.
+- [x] Update `index.html` favicon path from `/favicon.svg` to `./favicon.svg`.
+- [ ] Add/verify GitHub Pages deployment settings (depends on how you publish: repo root vs subfolder).
 
